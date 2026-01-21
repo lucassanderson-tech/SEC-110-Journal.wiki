@@ -3,4 +3,4 @@ This is Lucas Sanderson's GitHub Wiki page for the Champlain College course SEC-
 
 ## Table of Contents
 
-# [Create a Tech Journal](url)
+# [1.3 Create a Tech Journal](https://github.com/lucassanderson-tech/SEC-110-Journal/wiki/1.3-%E2%80%90-Create-a-Tech-Journal)
