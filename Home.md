@@ -11,5 +11,5 @@ This is Lucas Sanderson's GitHub Wiki page for the Champlain College course SEC-
 ### Week 4
 #### [Assignment 4.1 Find the Phish! ](https://github.com/lucassanderson-tech/SEC-110-Journal/wiki#:~:text=Assignment%204.1%3A%20Find%20the%20Phish!)
 ### Week 5
-
+#### [Class Activity 5.1: Password Security](https://github.com/lucassanderson-tech/SEC-110-Journal/wiki#:~:text=Class%20Activity%205.1%3A%20Password%20Security)
 ### Week 6
