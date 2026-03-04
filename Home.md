@@ -11,6 +11,7 @@ This is Lucas Sanderson's GitHub Wiki page for the Champlain College course SEC-
 #### [Assignment 2.2: Command History Puzzle](https://github.com/lucassanderson-tech/SEC-110-Journal/wiki/Assignment-2.2:-Command-History-Puzzle)
 ### Week 3
 #### [Class Activity 3.1 - Risk and Vulnerability](https://github.com/lucassanderson-tech/SEC-110-Journal/wiki/Class-Activity-3.1:-Risk-and-Vulnerabilities)
+#### [Assignment 3.1: Adversary Research](https://github.com/lucassanderson-tech/SEC-110-Journal/wiki/Assignment-3.1:-Adversary-Research)
 ### Week 4
 #### [Assignment 4.1 Find the Phish! ](https://github.com/lucassanderson-tech/SEC-110-Journal/wiki/Assignment-4.1:-Find-the-Phish!)
 ### Week 5
