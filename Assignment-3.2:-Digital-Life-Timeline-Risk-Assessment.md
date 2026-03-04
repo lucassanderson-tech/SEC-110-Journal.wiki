@@ -1,0 +1,3 @@
+I created a timeline of my daily life and activities where I might be sharing things online, then I answered a couple of questions for each timestamp.
+
+I had a bit of problems coming up with stuff because my schedule heavily depends on what day it is exactly but I just decided to do what I do "most days" (aka 3+ days a week during the school year. (technically not most as its below 50% but I would have almost nothing if I didn't chose this))
