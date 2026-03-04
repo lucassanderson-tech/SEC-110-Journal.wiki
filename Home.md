@@ -15,6 +15,7 @@ This is Lucas Sanderson's GitHub Wiki page for the Champlain College course SEC-
 #### [Assignment 3.2: Digital Life Timeline Risk Assessment](https://github.com/lucassanderson-tech/SEC-110-Journal/wiki/Assignment-3.2:-Digital-Life-Timeline-Risk-Assessment)
 ### Week 4
 #### [Assignment 4.1 Find the Phish! ](https://github.com/lucassanderson-tech/SEC-110-Journal/wiki/Assignment-4.1:-Find-the-Phish!)
+#### [Assignment 4.2 Bias in Media](https://github.com/lucassanderson-tech/SEC-110-Journal/wiki/Assignment-4.2:-Bias-in-the-Media)
 ### Week 5
 #### [Class Activity 5.1: Password Security](https://github.com/lucassanderson-tech/SEC-110-Journal/wiki/Class-Activity-5.1:-Password-Security)
 ### Week 6
