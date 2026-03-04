@@ -3,7 +3,7 @@ This is Lucas Sanderson's GitHub Wiki page for the Champlain College course SEC-
 
 ## Table of Contents
 ### Week 1
-#### [Assignment 1.3 Create a Tech Journal](https://github.com/lucassanderson-tech/SEC-110-Journal/wiki/1.3-%E2%80%90-Create-a-Tech-Journal)
+#### [Assignment 1.3 Create a Tech Journal](https://github.com/lucassanderson-tech/SEC-110-Journal/wiki/Assignment-1.3-%E2%80%90-Create-a-Tech-Journal)
 ### Week 2
 #### [Class Activity 2.1 Kali Linux Scavenger Hunt](https://github.com/lucassanderson-tech/SEC-110-Journal/wiki/Class-Activity-2.1)
 ### Week 3
