@@ -6,6 +6,7 @@ This is Lucas Sanderson's GitHub Wiki page for the Champlain College course SEC-
 #### [Assignment 1.3 Create a Tech Journal](https://github.com/lucassanderson-tech/SEC-110-Journal/wiki/Assignment-1.3-%E2%80%90-Create-a-Tech-Journal)
 ### Week 2
 #### [Class Activity 2.1 Kali Linux Scavenger Hunt](https://github.com/lucassanderson-tech/SEC-110-Journal/wiki/Class-Activity-2.1-Kali-Linux-Scavenger-Hunt)
+#### [Class Activity 2.2 Scripting with Kali](https://github.com/lucassanderson-tech/SEC-110-Journal/wiki/Class-Activity-2.2-Scripting-with-Kali)
 #### [Assignment 2.2: Command History Puzzle](https://github.com/lucassanderson-tech/SEC-110-Journal/wiki/Assignment-2.2:-Command-History-Puzzle)
 ### Week 3
 #### [Class Activity 3.1 - Risk and Vulnerability](https://github.com/lucassanderson-tech/SEC-110-Journal/wiki#:~:text=Class%20Activity%203.1%3A%20Risk%20and%20Vulnerabilities)
