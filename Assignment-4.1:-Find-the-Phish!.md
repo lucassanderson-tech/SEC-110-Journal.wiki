@@ -1,0 +1,3 @@
+The assignment was to look at attempts of phishing that people have done to you and explain why you thought it was phishing and what information they could have gotten but I ended up having to do online examples.
+
+I had so many issues doing this assignment, mostly because I just don't really get phishing emails, it got to the point that I gave up searching in my emails and started asking the people around me. Even after doing that I still didn't have enough though because they also don't get phishing emails or just delete them after they see them. So I had to give up and just use online examples and hope they would accept that.
