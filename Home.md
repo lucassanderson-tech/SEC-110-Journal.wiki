@@ -7,7 +7,7 @@ This is Lucas Sanderson's GitHub Wiki page for the Champlain College course SEC-
 ### Week 2
 #### [Class Activity 2.1 Kali Linux Scavenger Hunt](https://github.com/lucassanderson-tech/SEC-110-Journal/wiki/Class-Activity-2.1-Kali-Linux-Scavenger-Hunt)
 ### Week 3
-
+#### [Class Activity 3.1 - Risk and Vulnerability Activity](https://github.com/lucassanderson-tech/SEC-110-Journal/wiki#:~:text=Class%20Activity%203.1%3A%20Risk%20and%20Vulnerabilities)
 ### Week 4
 
 ### Week 5
